@@ -300,10 +300,21 @@ GET /api/scale/latest
 
 ---
 
-### IoT Scale
+### IoT Smart Scale
 
-<img width="1917" height="916" alt="image" src="https://github.com/user-attachments/assets/6f38cc0f-3460-4ca1-a75c-846f3fc7db41" />
+<table align="center">
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/6f38cc0f-3460-4ca1-a75c-846f3fc7db41" width="420"><br>
+<b>ESP32 & HX711 Smart Scale</b>
+</td>
 
+<td align="center">
+<img src="https://github.com/user-attachments/assets/70d2cb34-191a-433b-bace-1e2c4e2fbd9c" width="420"><br>
+<b>Hardware Prototype</b>
+</td>
+</tr>
+</table>
 
 ---
 
